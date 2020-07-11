@@ -14,6 +14,8 @@ The wakeup method will send the wakeup command to the ADC.
 The wakeup command enables the ADC and allows for other commands to be received.
 
 
+***
+
 
 ## sleep(adc)
 ### Parameters:
