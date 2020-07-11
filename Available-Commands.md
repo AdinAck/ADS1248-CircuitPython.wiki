@@ -32,6 +32,8 @@ The sleep command puts the ADC in a low power state, meaning it will not respond
 Note that the sleep command will not disable the internal voltage reference.
 
 
+***
+
 
 ## rst(adc)
 ### Parameters:
@@ -48,6 +50,8 @@ The reset command will reset the registers to defaults and reset the digital fil
 The reset command will not reset the serial interface.
 
 
+***
+
 
 ## rreg(adc, register, count)
 ### Parameters:
@@ -62,6 +66,8 @@ Array of register values as integers.
 The rreg method will send the rreg command to the ADC, then receive the register values and return them as an array of integers.
 
 
+***
+
 
 ## wreg(adc, register, data)
 ### Parameters:
@@ -75,6 +81,8 @@ None
 ### Description:
 The wreg method will send the wreg command to the ADC along with the provided list of register values.
 
+
+***
 
 
 ## selfOffset(adc)
@@ -92,6 +100,8 @@ The selfocal command initiates an internal offset calibration of the ADC.
 The OFC register will store the value that will be subtracted from all future conversion results.
 
 
+***
+
 
 ## fetch(adc, ref, inputs, raw=False)
 ### Parameters:
@@ -106,6 +116,8 @@ Differential voltages of inputs and ref (List of floats or binary)
 ### Description:
 The fetch method will configure the ADC to measure each input in the inputs list in relation to the ref pin and then append the result to an array that will be returned after all inputs have been measured.
 
+
+***
 
 
 # All ADC Commands
@@ -124,6 +136,8 @@ The wakeupAll method will send the wakeup command to all ADCs.
 The wakeup command enables the ADC and allows for other commands to be received.
 
 
+***
+
 
 ## sleepAll()
 ### Parameters:
@@ -139,6 +153,8 @@ The sleep command puts the ADC in a low power state, meaning it will not respond
 
 Note that the sleep command will not disable the internal voltage reference.
 
+
+***
 
 
 ## rstAll()
@@ -156,6 +172,8 @@ The reset command will reset the registers to defaults and reset the digital fil
 The reset command will not reset the serial interface.
 
 
+***
+
 
 ## rregAll(register, count)
 ### Parameters:
@@ -169,6 +187,8 @@ Array of arrays of register values as integers.
 The rregAll method will send the rreg command to all ADCs, then receive the register values and return them as an array of arrays containing register values as integers.
 
 
+***
+
 
 ## wregAll(register, data)
 ### Parameters:
@@ -181,6 +201,8 @@ None
 ### Description:
 The wregAll method will send the wreg command to all ADCs along with the provided list of register values.
 
+
+***
 
 
 ## selfOffsetAll()
@@ -197,6 +219,8 @@ The selfocal command initiates an internal offset calibration of the ADC.
 
 The OFC register will store the value that will be subtracted from all future conversion results.
 
+
+***
 
 
 ## fetchAll(ref, inputs, raw=False)
