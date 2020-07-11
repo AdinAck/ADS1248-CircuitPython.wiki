@@ -1,4 +1,4 @@
 # Table of Contents
 
-## Available commands
+## [Available Commands](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available_Commands)
 ## Learning
