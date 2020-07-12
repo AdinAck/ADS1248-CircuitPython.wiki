@@ -1,3 +1,11 @@
+## Quick Navigation
+### Single ADC Commands
+- [wakeup](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#wakeupadc)
+- [sleep](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#sleepadc)
+***
+
+### All ADC Commands
+
 # Single ADC Commands
 
 
