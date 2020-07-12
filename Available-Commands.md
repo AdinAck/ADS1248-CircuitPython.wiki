@@ -2,9 +2,21 @@
 ### Single ADC Commands
 - [wakeup](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#wakeupadc)
 - [sleep](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#sleepadc)
+- [rst](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#rstadc)
+- [rreg](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#rregadc-register-count)
+- [wreg](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#wregadc-register-data)
+- [selfOffset](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#selfoffsetadc)
+- [fetch](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#fetchadc-ref-inputs-rawfalse)
 ***
 
 ### All ADC Commands
+- [wakeupAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#wakeupAll)
+- [sleepAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#sleepAll)
+- [rstAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#rstAll)
+- [rregAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#rregAll-register-count)
+- [wregAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#wregAll-register-data)
+- [selfOffsetAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#selfoffsetAll)
+- [fetchAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#fetchAll-ref-inputs-rawfalse)
 
 # Single ADC Commands
 
