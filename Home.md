@@ -1,6 +1,6 @@
 ## Quick Navigation
 ### Single ADC Methods
-- [\_\_init\_\_](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#__init__cs_pin-drdy_pin-vref2048)
+- [\_\_init\_\_](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#__init__cs_pin-drdy_pin-vref2048)
 - [wakeup](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#wakeupadc)
 - [sleep](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#sleepadc)
 - [rst](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#rstadc)
