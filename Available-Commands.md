@@ -1,5 +1,6 @@
 ## Quick Navigation
 ### Single ADC Commands
+- [__init__]
 - [wakeup](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#wakeupadc)
 - [sleep](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#sleepadc)
 - [rst](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#rstadc)
@@ -23,6 +24,22 @@
 
 
 # Single ADC Commands
+
+
+## __init__(cs_pin, drdy_pin, vref=2.048)
+### Parameters:
+- Chip select pin (board pin object)
+- DRDY pin (board pin object)
+- Voltage reference to be used in calculations (float or int)
+
+### Returns:
+ADC object
+
+### Description:
+This is the initialization method for an ADC object, when a variable is set equal to this, the variable becomes an ADC object.
+
+
+***
 
 
 ## wakeup(adc)
