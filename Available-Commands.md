@@ -1,6 +1,6 @@
 ## Quick Navigation
 ### Single ADC Commands
-- [__init__]
+- [\_\_init\_\_]()
 - [wakeup](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#wakeupadc)
 - [sleep](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#sleepadc)
 - [rst](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#rstadc)
@@ -26,7 +26,7 @@
 # Single ADC Commands
 
 
-## __init__(cs_pin, drdy_pin, vref=2.048)
+## \_\_init\_\_(cs_pin, drdy_pin, vref=2.048)
 ### Parameters:
 - Chip select pin (board pin object)
 - DRDY pin (board pin object)
