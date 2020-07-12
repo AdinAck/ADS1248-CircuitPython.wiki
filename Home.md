@@ -1,23 +1,23 @@
 ## Quick Navigation
 ### Single ADC Methods
 - [\_\_init\_\_](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#__init__cs_pin-drdy_pin-vref2048)
-- [wakeup](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Home#wakeupadc)
-- [sleep](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Home#sleepadc)
-- [rst](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Home#rstadc)
-- [rreg](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Home#rregadc-register-count)
-- [wreg](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Home#wregadc-register-data)
-- [selfOffset](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Home#selfoffsetadc)
-- [fetch](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Home#fetchadc-ref-inputs-rawfalse)
+- [wakeup](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/#wakeupadc)
+- [sleep](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/#sleepadc)
+- [rst](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/#rstadc)
+- [rreg](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/#rregadc-register-count)
+- [wreg](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/#wregadc-register-data)
+- [selfOffset](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/#selfoffsetadc)
+- [fetch](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/#fetchadc-ref-inputs-rawfalse)
 ***
 
 ### Multi ADC Methods
-- [wakeupAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Home#wakeupall)
-- [sleepAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Home#sleepall)
-- [rstAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Home#rstall)
-- [rregAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Home#rregallregister-count)
-- [wregAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Home#wregallregister-data)
-- [selfOffsetAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Home#selfoffsetall)
-- [fetchAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Home#fetchallref-inputs-rawfalse)
+- [wakeupAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/#wakeupall)
+- [sleepAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/#sleepall)
+- [rstAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/#rstall)
+- [rregAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/#rregallregister-count)
+- [wregAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/#wregallregister-data)
+- [selfOffsetAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/#selfoffsetall)
+- [fetchAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/#fetchallref-inputs-rawfalse)
 
 
 ***
