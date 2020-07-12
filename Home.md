@@ -1,6 +1,10 @@
 ## Quick Navigation
-### Single ADC Methods
+### Initialisation
 - [\_\_init\_\_](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#__init__cs_pin-drdy_pin-vref2048)
+
+***
+
+### Single ADC Methods
 - [wakeup](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#wakeupadc)
 - [sleep](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#sleepadc)
 - [rst](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#rstadc)
@@ -8,6 +12,7 @@
 - [wreg](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#wregadc-register-data)
 - [selfOffset](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#selfoffsetadc)
 - [fetch](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#fetchadc-ref-inputs-rawfalse)
+
 ***
 
 ### Multi ADC Methods
@@ -23,7 +28,7 @@
 ***
 
 
-# Single ADC Commands
+# Initialisation
 
 
 ## \_\_init\_\_(cs_pin, drdy_pin, vref=2.048)
@@ -40,6 +45,9 @@ This is the initialization method for an ADS1248 object, when a variable is set 
 
 
 ***
+
+
+# Single ADC Commands
 
 
 ## wakeup(adc)
@@ -161,7 +169,7 @@ The fetch method will configure the ADC to measure each input in the inputs list
 ***
 
 
-# All ADC Commands
+# Multi ADC Commands
 
 
 ## wakeupAll()
