@@ -18,6 +18,10 @@
 - [selfOffsetAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#selfoffsetall)
 - [fetchAll](https://github.com/AdinAck/ADS1248-CircuitPython/wiki/Available-Commands#fetchallref-inputs-rawfalse)
 
+
+***
+
+
 # Single ADC Commands
 
 
