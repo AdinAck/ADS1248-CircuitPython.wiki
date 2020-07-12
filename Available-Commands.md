@@ -33,10 +33,10 @@
 - Voltage reference to be used in calculations (float or int)
 
 ### Returns:
-ADC object
+ADS1248 object
 
 ### Description:
-This is the initialization method for an ADC object, when a variable is set equal to this, the variable becomes an ADC object.
+This is the initialization method for an ADS1248 object, when a variable is set equal to this, the variable becomes an ADS1248 object.
 
 
 ***
