@@ -1,5 +1,5 @@
 ## Quick Navigation
-### Initialisation
+### Initialization
 - [\_\_init\_\_](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#__init__cs_pin-drdy_pin-vref2048)
 
 ***
@@ -28,7 +28,7 @@
 ***
 
 
-# Initialisation
+# Initialization
 
 
 ## \_\_init\_\_(cs_pin, drdy_pin, vref=2.048)
