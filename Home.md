@@ -47,7 +47,7 @@ This is the initialization method for an ADS1248 object, when a variable is set 
 ***
 
 
-# Single ADC Commands
+# Single ADC Methods
 
 
 ## wakeup(adc)
@@ -169,7 +169,7 @@ The fetch method will configure the ADC to measure each input in the inputs list
 ***
 
 
-# Multi ADC Commands
+# Multi ADC Methods
 
 
 ## wakeupAll()
