@@ -1,7 +1,7 @@
 ## Quick Navigation
 ### Initialization
-- [\_\_init\_\_](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#__init__cs_pin-drdy_pin-vref2048)
 - [setup](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#setupspi-start_pin-reset_pin-freq2000000)
+- [\_\_init\_\_](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#__init__cs_pin-drdy_pin-vref2048)
 
 ***
 
@@ -32,22 +32,6 @@
 # Initialization
 
 
-## \_\_init\_\_(cs_pin, drdy_pin, vref=2.048)
-### Parameters:
-- Chip select pin (board pin object)
-- DRDY pin (board pin object)
-- Voltage reference to be used in calculations (float or int)
-
-### Returns:
-ADS1248 object
-
-### Description:
-This is the initialization method for an ADS1248 object, when a variable is set equal to this, the variable becomes an ADS1248 object.
-
-
-***
-
-
 ## setup(spi, start_pin, reset_pin, freq=2000000)
 ### Parameters:
 - SPI bus (busio object)
@@ -60,6 +44,22 @@ None
 
 ### Description:
 This method sets up the ADS1248 bus for all ADCs.
+
+
+***
+
+
+## \_\_init\_\_(cs_pin, drdy_pin, vref=2.048)
+### Parameters:
+- Chip select pin (board pin object)
+- DRDY pin (board pin object)
+- Voltage reference to be used in calculations (float or int)
+
+### Returns:
+ADS1248 object
+
+### Description:
+This is the initialization method for an ADS1248 object, when a variable is set equal to this, the variable becomes an ADS1248 object.
 
 
 ***
