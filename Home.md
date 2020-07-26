@@ -1,6 +1,7 @@
 ## Quick Navigation
 ### Initialization
 - [\_\_init\_\_](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#__init__cs_pin-drdy_pin-vref2048)
+- [setup](https://github.com/AdinAck/ADS1248-CircuitPython/wiki#setupspi-start_pin-reset_pin-freq2000000)
 
 ***
 
