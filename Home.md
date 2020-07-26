@@ -47,6 +47,23 @@ This is the initialization method for an ADS1248 object, when a variable is set 
 ***
 
 
+## setup(spi, start_pin, reset_pin, freq=2000000)
+### Parameters:
+- SPI bus (busio object)
+- start pin (board pin object)
+- reset pin (board pin object)
+- SPI bus frequency (int)
+
+### Returns:
+None
+
+### Description:
+This method sets up the ADS1248 bus for all ADCs.
+
+
+***
+
+
 # Single ADC Methods
 
 
